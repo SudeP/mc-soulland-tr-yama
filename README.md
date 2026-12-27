@@ -73,6 +73,39 @@ ardından kurulum komutunu yeniden çalıştırın.
 Değişen her dosyanın ilk hali `.minecraft\soulland-tr-backup` klasörüne yedeklenir.
 Modpaketi güncellendikten sonra eski yedeği silin, yoksa kaldırma işlemi eski sürümün dosyalarını geri getirir.
 
+## Tuş çakışmalarını düzeltme (isteğe bağlı)
+
+Modpaketinde bazı tuşlar çakışıyor, ırk yeteneklerinin ilk iki tuşu da atanmamış geliyor. Oyunu kapatıp çalıştırın:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tuslar.ps1
+```
+
+Geri almak için:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tuslar.ps1 -GeriAl
+```
+
+Tuş adları Türkçe Q klavyeye göredir:
+
+| İşlev | Yeni tuş |
+|---|---|
+| Irk yeteneği 1 / 2 / 3 | R / " (1'in solundaki) / * (0'ın sağındaki) |
+| Büyü çarkı | Caps Lock |
+| Yakınlaştırma | Ş |
+| Serbest bakış | F4 |
+| Yoldaş çağır / yoldaş ekranı | H / F9 |
+| Soulsweapons özel yeteneği / ay ışığı | ı / G |
+| Cataclysm miğfer yeteneği | , (virgül) |
+| Kilitlenme eklemi değiştir | F6 |
+| Ansiklopedi | F8 |
+| Görev arayüzü / görev eylemleri / bildirim temizle | Home / Insert / Delete |
+| WingStance | Numpad 6 |
+
+Orta tuş yalnızca kilitlenmeye bırakılır; zindan ayarları, Just Zoom ayarları, araç çubuğu kaydet/yükle ve gökyüzü hata ayıklama tuşları boşaltılır.
+Elde tutulan silaha göre çalışan bazı tuşlar (Z X C B V, fare yan tuşları, 1 2 3) bilerek paylaşımlı bırakıldı.
+
 ## Sorun giderme
 
 - **Hâlâ İngilizce:** Oyunda *Seçenekler → Dil → Türkçe*, *Kaynak Paketleri*nde `Soulrend_Turkce_Yama` etkin olmalı.

@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## 1.2.0 - 2026-12-27
+- İsteğe bağlı `tuslar.ps1`: çakışan tuşlar yeniden dağıtıldı, ırk yeteneklerine tuş atandı.
+
 ## 1.1.0 - 2026-12-27
 Aşağıdaki aşamalar tek sürümde toplandı; ara halleri ayrıca saklanmadı.
 

@@ -1,0 +1,23 @@
+key_key.origins.primary_active:key.keyboard.r
+key_key.origins.secondary_active:key.keyboard.grave.accent
+key_key.medievalorigins.tertiary_active:key.keyboard.minus
+key_key.irons_spellbooks.spell_wheel:key.keyboard.caps.lock
+key_justzoom.keybinds.keybind.zoom:key.keyboard.semicolon
+key_key.cataclysm.helmet_ability:key.keyboard.backslash
+key_key.soulsweapons.keybind_ability:key.keyboard.i
+key_key.soulsweapons.effect_shoot_moonlight:key.keyboard.g
+key_key.shouldersurfing.free_look:key.keyboard.f4
+key_key.betterlockon.change_lock_on_joint:key.keyboard.f6
+key_key.familiarslib.summoning_key:key.keyboard.h
+key_key.familiarslib.screen_key:key.keyboard.f9
+key_key.shels_quest_book.encyclopedia:key.keyboard.f8
+key_key.uiquest.open:key.keyboard.home
+key_key.uiquest.quest_actions:key.keyboard.insert
+key_key.toastcontrol.clear:key.keyboard.delete
+key_key.dungeonconfig.open:key.keyboard.unknown
+key_justzoom.keybinds.keybind.open_options:key.keyboard.unknown
+key_WingStance Mode:key.keyboard.keypad.6
+key_key.pickItem:key.keyboard.unknown
+key_key.saveToolbarActivator:key.keyboard.unknown
+key_key.loadToolbarActivator:key.keyboard.unknown
+key_key.forgeskyboxes.toggle.debug_hud:key.keyboard.unknown
