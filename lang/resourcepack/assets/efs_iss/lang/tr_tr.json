@@ -1,0 +1,22 @@
+{
+  "skill.efs_iss.against_magic": "Büyü Bağışıklığı",
+  "skill.efs_iss.blood_into_mana": "Kanı Manaya Çevir",
+  "skill.efs_iss.hasty_casting": "Atik Büyücülük",
+  "skill.efs_iss.auto_heal.tooltip": "Mana 0'dan büyük olduğunda, eşdeğer oranda can yenilemek için otomatik olarak mana tüketir",
+  "skill.efs_iss.against_magic.tooltip": "Kullanıcıya son derece yüksek büyü direnci kazandırır",
+  "skill.efs_iss.mana_shield.tooltip": "Hasar alındığında, hasarı dengelemek için hasar değerinin maks. cana oranıyla orantılı mana tüketir",
+  "skill.efs_iss.magic_sword": "Büyülü Kılıç",
+  "skill.efs_iss.rapid_chant": "Hızlı Büyü Okuma",
+  "skill.efs_iss.mana_shield": "Mana Kalkanı",
+  "skill.efs_iss.breathe_again.tooltip": "Ölümcül hasar alındığında, o hasardan kaçınmak için anında tüm manayı tüketir",
+  "skill.efs_iss.reserve_mana.tooltip": "Mana, maks. mananın %%10'unun altına düştüğünde anında yeniden doldurur",
+  "skill.efs_iss.blood_into_mana.tooltip": "Can, maks. canın %%20'sinden fazlayken:\n\nTüm mana bedelleri orantılı olarak can tüketimiyle değiştirilir",
+  "skill.efs_iss.rapid_chant.tooltip": "Büyü yapma süresini büyük ölçüde azaltırken, odaklanmalı büyülerin süresini önemli ölçüde artırır",
+  "skill.efs_iss.magic_sword.tooltip": "Bir silah savuruşu sona erdiğinde seçili büyüyü otomatik olarak yapar\n\nBekleme süresiyle kısıtlanmaz, ancak yapılan büyünün seviyesi 10*(mevcut bekleme süresi/maks. bekleme süresi) kadar azalır\n\nSeviye 0'ın altındaysa büyü yapılmaz",
+  "skill.efs_iss.auto_heal": "Otomatik İyileşme",
+  "skill.efs_iss.breathe_again": "İkinci Nefes",
+  "skill.efs_iss.connect_root": "§4§l✡ Köke Bağlan ✡",
+  "skill.efs_iss.reserve_mana": "Yedek Mana",
+  "skill.efs_iss.hasty_casting.tooltip": "Büyü yaparken kullanıcının hareket hızını büyük ölçüde artırır",
+  "skill.efs_iss.connect_root.tooltip": "§6Kendini beslemek için kökten sonsuz bir mana kaynağı çeker"
+}

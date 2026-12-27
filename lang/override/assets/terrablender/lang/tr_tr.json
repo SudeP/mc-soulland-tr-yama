@@ -1,0 +1,4 @@
+{
+  "commands.terrablender.biomeparams.failed": "Parametreler belirlenemedi",
+  "commands.terrablender.biomeparams.success": "%s %s %s konumundaki parametreler: %s"
+}

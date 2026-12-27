@@ -1,0 +1,6 @@
+{
+  "text.autoconfig.betterfortresses-fabric-1_20.option.general.disableVanillaFortresses.@Tooltip": "Varsayılan Nether Kalelerinin devre dışı bırakılıp bırakılmayacağı.",
+  "Use /locate structure betterfortresses:fortress instead!": "Bunun yerine /locate structure betterfortresses:fortress komutunu kullanın!",
+  "text.autoconfig.betterfortresses-fabric-1_20.title": "YUNG's Better Nether Fortresses",
+  "text.autoconfig.betterfortresses-fabric-1_20.option.general.disableVanillaFortresses": "Varsayılan Nether Kalelerini Devre Dışı Bırak"
+}

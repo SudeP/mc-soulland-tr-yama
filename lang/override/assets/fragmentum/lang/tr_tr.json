@@ -1,0 +1,19 @@
+{
+  "config.fragmentum.format.potency.9": "X",
+  "config.fragmentum.worldReloadWrapper": "%s\n\n§6⚠ Bu seçeneğin uygulanması için dünyanın yeniden yüklenmesi gerekir!",
+  "config.fragmentum.format.chunks": "%s Yığın",
+  "config.fragmentum.format.potency.6": "VII",
+  "config.fragmentum.anyReloadWrapper": "%s\n\n§6⚠ Bu seçeneğin uygulanması için dünyanın yeniden yüklenmesi veya /reload komutu gerekir!",
+  "config.fragmentum.format.potency.8": "IX",
+  "config.fragmentum.format.potency.3": "VI",
+  "config.fragmentum.format.blocks": "%s Blok",
+  "config.fragmentum.format.potency.5": "VI",
+  "config.fragmentum.format.potency.2": "III",
+  "config.fragmentum.format.potency.1": "II",
+  "config.fragmentum.format.potency.0": "I",
+  "config.fragmentum.format.seconds": "%s Saniye",
+  "config.fragmentum.format.potency.4": "V",
+  "config.fragmentum.format.minutes": "%s Dakika",
+  "config.fragmentum.format.percentage": "%s%%",
+  "config.fragmentum.format.potency.7": "VIII"
+}

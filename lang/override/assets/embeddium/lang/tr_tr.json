@@ -1,0 +1,9 @@
+{
+  "embeddium.options.fullscreen.resolution.tooltip": "Tam ekran modunda oyunun çözünürlüğünü kontrol eder.",
+  "embeddium.options.use_quad_normals_for_lighting.tooltip": "Etkinleştirildiğinde Embeddium, vanilya dışı blok yüzlerine eksen hizalı yönlerine değil, gerçek baktıkları yöne göre gölgelendirme uygular. Bu, Forge deneysel ışık boru hattı devre dışı bırakıldığında (en iyi performans için önerilir) aydınlatma kalitesini artırabilir.\n\nDeneysel ışık boru hattı etkinse hiçbir etkisi yoktur.",
+  "embeddium.options.added_by_mod_string": "Mod tarafından eklendi: %s",
+  "embeddium.conflicting_mod_list": "[{2}]",
+  "embeddium.search_bar_empty": "Seçeneklerde ara...",
+  "embeddium.conflicting_mod": "Embeddium, görüntüleme sorunlarına/çökmelere neden olduğu bilinen modların varlığını algıladı. Bunları kaldırmanız önerilir. Aşağıdaki listeye bakın.",
+  "embeddium.options.use_quad_normals_for_lighting.name": "Doğru Dörtgen Gölgelendirmesi Kullan"
+}

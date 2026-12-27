@@ -1,0 +1,14 @@
+{
+  "options.showAll": "Hepsini Göster",
+  "options.showNone": "Atanmamışları Göster",
+  "options.sortZA": "Z->bir",
+  "options.key": "Anahtar",
+  "options.showConflicts": "Çakışmaları göster",
+  "options.sortAZ": "bir->Z",
+  "options.availableKeys": "Boşta Anahtarlar",
+  "options.toggleFree": "Serbest Geçiş",
+  "options.category": "Kategori",
+  "options.sortNone": "Hiç",
+  "options.confirmReset": "Onayla?",
+  "options.sort": "Sırala"
+}

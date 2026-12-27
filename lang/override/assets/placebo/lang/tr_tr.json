@@ -1,0 +1,8 @@
+{
+  "placebo.cmd.serialize_success": "%s, %s konumuna kaydedildi.",
+  "key.categories.placebo": "Placebo",
+  "placebo.toggleTrails": "Destekçi İzlerini Aç/Kapat",
+  "placebo.toggleWings": "Destekçi Kanatlarını Aç/Kapat",
+  "placebo.cmd.not_found": "%s bulunamadı.",
+  "placebo.cmd.serialize_failure": "Serileştirme işlemi sırasında bir hata oluştu."
+}

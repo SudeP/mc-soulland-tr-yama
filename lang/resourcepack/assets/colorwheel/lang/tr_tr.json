@@ -1,0 +1,23 @@
+{
+  "colorwheel.fallback_mode": "yedek mod",
+  "command.colorwheel.fallback_mode.get.off": "Yedek mod devre dışı",
+  "command.colorwheel.alert_incompatible_pack.set.off": "Uyumsuz gölgelendirici paketi uyarısı artık devre dışı",
+  "command.colorwheel.alert_broken_pack.set.on": "Bozuk gölgelendirici paketi uyarısı artık etkin",
+  "colorwheel.alert.incompatible_pack.warning": "Bu gölgelendirici paketi modu desteklemiyor; görsel aksaklıklar veya başka grafik sorunları yaşayabilirsiniz.\nSorunlarla karşılaşırsanız gölgelendirici paketi geliştiricisiyle iletişime geçmeyi düşünün.",
+  "command.colorwheel.fallback_mode.get.on": "Yedek mod etkin",
+  "colorwheel.alert.broken_pack.disable": "Bu uyarıyı sustur",
+  "colorwheel.alert.incompatible_pack.disable": "Bu uyarıyı sustur",
+  "command.colorwheel.alert_incompatible_pack.get.off": "Uyumsuz gölgelendirici paketi uyarısı devre dışı",
+  "command.colorwheel.alert_incompatible_pack.get.on": "Uyumsuz gölgelendirici paketi uyarısı etkin",
+  "command.colorwheel.fallback_mode.set.on": "Yedek mod artık etkin. Burada ejderhalar var!",
+  "colorwheel.alert.incompatible_pack.patch_available": "Bunun yerine Gölgelendirici Paketleri menüsünden %1$s paketini seçmelisiniz",
+  "colorwheel.alert.incompatible_pack": "%1$s gölgelendirici paketi düzgün çalışmayabilir",
+  "command.colorwheel.alert_incompatible_pack.set.on": "Uyumsuz gölgelendirici paketi uyarısı artık etkin",
+  "colorwheel.click_here": "buraya tıklayın",
+  "command.colorwheel.alert_broken_pack.get.on": "Bozuk gölgelendirici paketi uyarısı etkin",
+  "command.colorwheel.fallback_mode.set.off": "Yedek mod artık devre dışı",
+  "colorwheel.alert.broken_pack": "Mevcut gölgelendirici paketi bozuk gölgelendiriciler içeriyor, grafik sorunları beklenebilir",
+  "colorwheel.fallback_mode.enable": "Yedek modu etkinleştir",
+  "command.colorwheel.alert_broken_pack.get.off": "Bozuk gölgelendirici paketi uyarısı devre dışı",
+  "command.colorwheel.alert_broken_pack.set.off": "Bozuk gölgelendirici paketi uyarısı artık devre dışı"
+}

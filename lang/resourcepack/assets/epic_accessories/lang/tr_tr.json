@@ -1,0 +1,19 @@
+{
+  "epic_accessories.config.enhancedModels.tooltip": "Desteklenen aksesuarlar için eski genel tutucuları yerine tam oturan modeller kullanır.",
+  "epic_accessories.config.defaults": "Varsayılanları geri yükle",
+  "epic_accessories.config.windMotion.tooltip": "Desteklenen kumaşlara hafif bir esinti ekler. Kumaş hareketi seçeneğini gerektirir.",
+  "epic_accessories.config.armorVisibility": "Zırh üzerine giydir",
+  "epic_accessories.config.fallbackModels.tooltip": "Kendi işleyicisi olmayan eşyalar için giyilebilir modeller gösterir. Orijinal modlarda olduğu gibi bu eşyaları görünmez tutmak için kapatın. Klasik görünümden bağımsızdır.",
+  "epic_accessories.config.enhancedModels": "Uyumlu modeller",
+  "epic_accessories.config.title": "Epic Accessories — Görünüm",
+  "epic_accessories.config.unavailable": "Ayarlar hâlâ yükleniyor. Lütfen bu menüyü daha sonra tekrar açın.",
+  "epic_accessories.config.accessorySway.tooltip": "Desteklenen asılı yedek aksesuarlar oyuncu hareketiyle sallanır. Yerel fener animasyonları kendi modu tarafından kontrol edilmeye devam eder.",
+  "epic_accessories.config.fallbackModels": "Ekstra modeller",
+  "epic_accessories.config.armorVisibility.tooltip": "Botları, eldivenleri ve gövde aksesuarlarını eşleşen zırh yuvasındaki standart zırhın üzerine oturtur. Çok hacimli özel zırhlarla yine de çakışabilir.",
+  "epic_accessories.config.clothMotion": "Kumaş hareketi",
+  "epic_accessories.config.classicLook": "Klasik görünüm",
+  "epic_accessories.config.accessorySway": "Süs salınımı",
+  "epic_accessories.config.windMotion": "Hafif rüzgar",
+  "epic_accessories.config.clothMotion.tooltip": "Desteklenen cübbeler ve pelerinler hareketle birlikte bükülür ve süzülür. Bu kapalıyken mevcut yerel animasyonlar korunur.",
+  "epic_accessories.config.classicLook.tooltip": "Önceki görünümü ve Epic Fight düzeltmelerini korur. Eklenen kumaş hareketini, süs salınımını, zırh uyumunu ve yeniden tasarlanan tutucuları devre dışı bırakır. Bireysel seçenekleriniz hatırlanır."
+}

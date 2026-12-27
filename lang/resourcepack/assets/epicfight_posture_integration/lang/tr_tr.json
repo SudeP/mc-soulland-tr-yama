@@ -1,0 +1,22 @@
+{
+  "epicfight_posture_integration.discovery.failures": "%s yama hatası",
+  "config.epicfight_posture_integration.mob_health_bar_visibility": "Can ve Duruş Çubukları: %s",
+  "config.epicfight_posture_integration.title": "Epic Fight Duruş Entegrasyonu",
+  "epicfight_posture_integration.discovery.skipped": "%s kayıt atlandı",
+  "config.epicfight_posture_integration.mob_health_bar_visibility.always": "Her Zaman",
+  "config.epicfight_posture_integration.mob_health_bar_visibility.hidden": "Gizli",
+  "epicfight_posture_integration.discovery.attention": "[Epic Fight Posture Integration] Uyumluluk güncellemesi dikkat gerektiriyor: %s. Sunucu günlüğüne bakın.",
+  "config.epicfight_posture_integration.execution_sound_volume.description": "İnfaz sesi düzeyini ayarlayın.",
+  "epicfight_posture_integration.discovery.failed": "[Epic Fight Posture Integration] İşleyici keşfi başarısız oldu. Sunucu günlüğüne bakın.",
+  "epicfight_posture_integration.discovery.conflicts": "%s işleyici çakışması",
+  "epicfight_posture_integration.discovery.enabled": "%s yaratık türü etkinleştirildi",
+  "config.epicfight_posture_integration.mob_health_bar_visibility.description": "Can ve duruş çubuklarının ne zaman görüneceğini seçin.",
+  "config.epicfight_posture_integration.execution_sound_volume": "İnfaz Sesi Düzeyi: %s%%",
+  "config.epicfight_posture_integration.mob_health_bar_visibility.damaged_only": "Yalnızca Hasarlıyken",
+  "epicfight_posture_integration.server_version_mismatch": "[Epic Fight Posture Integration] Bu sunucu %s sürümünü çalıştırıyor (sizdeki sürüm: %s). Sunucuyla aynı sürümü yüklemeniz önerilir.",
+  "config.epicfight_posture_integration.reset": "Sıfırla",
+  "epicfight_posture_integration.discovery.separator": ", ",
+  "epicfight_posture_integration.discovery.updated": "[Epic Fight Posture Integration] Uyumluluk güncellendi: %s.",
+  "epicfight_posture_integration.discovery.disabled": "%s yaratık türü devre dışı bırakıldı",
+  "epicfight_posture_integration.discovery.patched": "%s mevcut yaratık yamalandı"
+}

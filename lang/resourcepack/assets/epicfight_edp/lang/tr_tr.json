@@ -1,0 +1,10 @@
+{
+  "epicfight_edp.key.config_name": "Epic Fight - Genişletilmiş Veri Paketleri",
+  "epicfight_edp.style.charged_two_hand": "Yüklü Genel",
+  "epicfight.style.charged_common": "Yüklü Genel",
+  "epicfight_edp.key.charged_attack": "Yüklü Saldırı",
+  "epicfight.style.charged_one_hand": "Yüklü Tek El",
+  "epicfight_edp.style.charged_common": "Yüklü Genel",
+  "epicfight_edp.style.charged_one_hand": "Yüklü Tek El",
+  "epicfight.style.charged_two_hand": "Yüklü Genel"
+}

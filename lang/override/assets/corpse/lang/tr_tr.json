@@ -1,0 +1,22 @@
+{
+  "tooltip.corpse.death_date": "%s tarihinde öldü",
+  "gui.corpse.death_history.date_format": "yyyy/MM/dd HH:mm:ss",
+  "config.jade.plugin_corpse.corpse": "Ceset",
+  "gui.corpse.death_history.title": "Oyuncu Ölüm Geçmişi",
+  "button.corpse.transfer_items": "Eşyaları Aktar",
+  "button.corpse.next": "Sonraki",
+  "tooltip.corpse.teleport": "Işınlan",
+  "entity.corpse.corpse_of": "%s cesedi",
+  "button.corpse.show_items": "Eşyalar",
+  "message.corpse.no_death_history": "Oyuncu ölüm geçmişi yok",
+  "entity.corpse.corpse": "Ceset",
+  "gui.corpse.death_history.dimension": "Boyut",
+  "gui.corpse.death_history.name": "Ad",
+  "gui.corpse.page": "%s / %s",
+  "key.corpse.death_history": "Oyuncu Ölüm Geçmişini Aç",
+  "button.corpse.additional_items": "İlave Eşyalar",
+  "button.corpse.previous": "Geri",
+  "gui.corpse.death_history.location": "Konum",
+  "chat.corpse.teleport_death_location": "Ölüm konumuna ışınlanmak için tıkla %s",
+  "tooltip.corpse.item_count": "%s istif(ler) içeriyor"
+}

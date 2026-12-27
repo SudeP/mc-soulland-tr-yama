@@ -1,0 +1,18 @@
+{
+  "particle_effects.modmenu.no_config_library_screen.message": "Particle Effects Yapılandırma Ekranını açmak için §6§lYet Another Config Lib [YACL]§f kurmanız gerekir\n\n§a§lYACL §6§lModrinth §a§lsayfası açılsın mı?",
+  "particle_effects.modmenu.title": "§lParticle Effects Yapılandırması",
+  "particle_effects.modmenu.formatter.mod_or_vanilla.true": "Particle etkiler",
+  "modmenu.descriptionTranslation.particle_effects": "Vanilya Minecraft'taki her efekt için benzersiz dokulu parçacıklar ekleyen görsel Fabric modu!",
+  "particle_effects.modmenu.formatter.enabled_or_disabled.true": "Etkin",
+  "particle_effects.modmenu.option.debug_log_enabled.description": "Etkinleştirilirse hata ayıklama için konsola ek bilgiler kaydedilir; devre dışı bırakılırsa kaydedilmez.",
+  "particle_effects.modmenu.option.debug_log_enabled.name": "§6Hata Ayıklama Günlüğü Etkin",
+  "particle_effects.modmenu.option.mod_enabled.name": "Mod Etkin",
+  "particle_effects.modmenu.formatter.mod_or_vanilla.false": "Vanilya",
+  "particle_effects.modmenu.option.potion_particles.name": "İksirlerde Parçacıklar",
+  "particle_effects.modmenu.category.vanilla_particles.name": "§lVanilya Parçacıkları",
+  "particle_effects.modmenu.option.vanilla_particle.description": "Bu efektin vanilyada kendi parçacığı vardır. Hangisinin gösterileceğini seçin: Particle Effects'ten mi yoksa vanilyadan mı.\n\nVarlıkların etrafındaki parçacıklar için ve \"İksirlerde Parçacıklar\" etkinse iksirler için de geçerlidir.\n\nSeçilen parçacık önizlemede gösterilir.",
+  "particle_effects.modmenu.category.general.name": "§lGenel",
+  "particle_effects.modmenu.formatter.enabled_or_disabled.false": "Devre Dışı",
+  "particle_effects.modmenu.option.potion_particles.description": "Vanilyada patlayıcı iksirler, kalıcı bulutlar ve iksirli oklar, efektin kendi parçacığı olsa bile her zaman düz renkli girdaplar gösterir.\n\nEtkinleştirilirse girdaplar efektlerin parçacıklarıyla değiştirilir. Kendi vanilya parçacığına sahip efektler için hangi parçacığın kullanılacağı, oyun sürümünüzde bu tür efektler varsa \"Vanilya Parçacıkları\" kategorisinden seçilir.\n\nDevre dışı bırakılırsa iksirler vanilya girdaplarını korur. Varlıkların etrafındaki parçacıklar bu seçenekten etkilenmez.",
+  "particle_effects.modmenu.option.mod_enabled.description": "Etkinleştirilirse her efektin her parçacığı benzersiz bir doku ile değiştirilir; devre dışı bırakılırsa değiştirilmez."
+}

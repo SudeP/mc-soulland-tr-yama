@@ -1,0 +1,9 @@
+{
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[0]": "Henüz temizlenmemişse tapınaktaki oyunculara",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids": "Vanilya Piramitlerini Devre Dışı Bırak",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[1]": "madenci yorgunluğu uygulanıp uygulanmayacağı.",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue": "Madenci Yorgunluğu Uygula",
+  "Use /locate structure betterdeserttemples:desert_temple instead!": "Bunun yerine /locate structure betterdeserttemples:desert_temple komutunu kullanın!",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids.@Tooltip": "Vanilya çöl piramitlerinin devre dışı bırakılıp bırakılmayacağı.",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.title": "YUNG's Better Desert Temples"
+}

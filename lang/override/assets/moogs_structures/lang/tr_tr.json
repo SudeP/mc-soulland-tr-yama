@@ -1,0 +1,17 @@
+{
+  "moogs_structures.cloth_required.title": "Moog's Structure Lib",
+  "moogs_structures.config.title": "Moog's Structures",
+  "moogs_structures.config.all_of_mod": "Tüm %s",
+  "moogs_structures.config.turned_off_by": "%s: %s tarafından kapatıldı",
+  "moogs_structures.config.reload_notice": "Değişiklikler, ana menüye dönüp dünyaya yeniden girdiğinizde yeni yığınlara uygulanır.",
+  "moogs_structures.config.universal_frequency.tooltip": "Buradaki her yapının ne kadar yaygın olduğu. 2x yaklaşık iki kat daha fazla anlamına gelir.",
+  "moogs_structures.config.category.replace_vanilla": "Vanilya Yapılarını Değiştir",
+  "moogs_structures.config.preview.unavailable": "Bu mod için önizleme yok.",
+  "moogs_structures.config.universal_frequency": "Genel sıklık",
+  "moogs_structures.config.category.structures": "Yapılar",
+  "moogs_structures.config.enabled": "Etkin",
+  "moogs_structures.cloth_required.message": "Moog's Structure Lib yapılandırma ekranı Cloth Config API gerektirir. Oyun içinde yapılandırmak için kurun.",
+  "moogs_structures.config.mod_frequency.tooltip": "Bu modun yapılarının ne kadar yaygın olduğu.",
+  "moogs_structures.config.disabled": "Devre Dışı",
+  "moogs_structures.config.preview": "Önizleme"
+}

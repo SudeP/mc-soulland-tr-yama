@@ -1,0 +1,12 @@
+{
+  "key.invincible.key2": "İkincil Eylem",
+  "key.invincible.key2.description": "Genellikle engelleme, nişan alma veya ikincil dövüş eylemleri için kullanılır.",
+  "key.invincible.category": "Invincible Lib Eylemleri",
+  "key.invincible.key4.description": "Atanmışsa ek bir özel veya destek yeteneğini etkinleştirir.",
+  "key.invincible.key3": "Özel Yetenek 1",
+  "key.invincible.key3.description": "Kullanılabilir olduğunda özel bir yeteneği veya alternatif bir beceriyi tetikler.",
+  "key.invincible.key1": "Birincil Eylem",
+  "commands.invincible.reload": "[Invincible Lib]: Beceriler Yeniden Yüklendi!",
+  "key.invincible.key1.description": "Genellikle ana saldırınızı veya birincil dövüş eyleminizi gerçekleştirir.",
+  "key.invincible.key4": "Özel Yetenek 2"
+}

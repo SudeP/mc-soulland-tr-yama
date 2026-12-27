@@ -1,0 +1,14 @@
+{
+  "item.autoleveling.whitelist_tool": "Beyaz Liste Aracı",
+  "config.jade.plugin_autoleveling.level": "Seviye",
+  "item.autoleveling.blacklist_tool": "Kara Liste Aracı",
+  "item.autoleveling.whitelist_tool.added": "%s beyaz listeye eklendi",
+  "item.autoleveling.blacklist_tool.added": "%s kara listeye eklendi",
+  "autoleveling.level": "Sv.%s",
+  "item.autoleveling.whitelist_tool.removed": "%s beyaz listeden kaldırıldı",
+  "jade.autoleveling.tooltip": "Seviye: %d",
+  "itemGroup.autoleveling": "Otomatik Seviyeleme Araçları",
+  "item.autoleveling.blacklist_tool.tooltip": "§eVarlığı kara listeye ekler veya çıkarır",
+  "item.autoleveling.blacklist_tool.removed": "%s kara listeden kaldırıldı",
+  "item.autoleveling.whitelist_tool.tooltip": "§eVarlığı beyaz listeye ekler veya çıkarır"
+}

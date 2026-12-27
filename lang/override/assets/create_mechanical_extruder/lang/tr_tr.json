@@ -1,0 +1,21 @@
+{
+  "block.create_mechanical_extruder.mechanical_extruder": "Mekanik Ekstrüder",
+  "create_mechanical_extruder.goggles.recipe_requirement.output": "Çıkış dolu veya uyumsuz",
+  "create_mechanical_extruder.ui.recipe_requirement.max_height": "Maks. Y: %s",
+  "create_mechanical_extruder.goggles.recipe_requirement.biome": "Yanlış biyom",
+  "create_mechanical_extruder.ponder.extruder.text_4": "Çıktılar otomasyon ile de çıkarılabilir",
+  "create_mechanical_extruder.recipe.extruding": "Ekstrüzyon tarifi",
+  "create_mechanical_extruder.ponder.extruder.text_2": "Üretim, yanındaki ve altındaki bloklara bağlıdır.",
+  "itemGroup.create_mechanical_extruder:main": "Create Mekanik Ekstrüder",
+  "create_mechanical_extruder.ui.recipe_requirement.min_speed": "Min. Hız: %s",
+  "create_mechanical_extruder.ui.recipe_requirement.min_height": "Min. Y: %s",
+  "create_mechanical_extruder.ponder.extruder.header": "Blok üretimi",
+  "create_mechanical_extruder.goggles.bonks": "%1$s vuruş",
+  "create_mechanical_extruder.goggles.recipe_requirement.min_height": "Çok alçak",
+  "create_mechanical_extruder.goggles.recipe_requirement.min_speed": "Yetersiz hız",
+  "create_mechanical_extruder.goggles.recipe_requirement.max_height": "Çok yüksek",
+  "create_mechanical_extruder.goggles.recipe_requirement.ingredients": "Eksik malzemeler",
+  "create_mechanical_extruder.ponder.extruder.text_5": "Bir malzeme kombinasyonunun birden fazla olası sonucu olduğunda, filtre yuvası ile belirtilebilir",
+  "create_mechanical_extruder.ponder.extruder.text_3": "İşlem tamamlandığında, ürün sağ tıklama ile alınabilir",
+  "create_mechanical_extruder.ponder.extruder.text_1": "Ekstrüder, blok üretmek için dönme kuvveti kullanır"
+}

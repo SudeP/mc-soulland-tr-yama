@@ -1,0 +1,13 @@
+{
+  "key.raws_visual_keybinder.category": "Visual Keybinder",
+  "raws_visual_keybinder.action_result_message.preset_loaded": "%s ön ayarı yüklendi",
+  "key.raws_visual_keybinder.switch_to_preset_3": "Ön ayar 3'e geç",
+  "key.raws_visual_keybinder.switch_to_preset_4": "Ön ayar 4'e geç",
+  "raws_visual_keybinder.screen.button.raws_visual_keybinder_button": "Visual Keybinder",
+  "raws_visual_keybinder.action_result_message.loading_preset_failed": "Ön ayar yüklenirken bir hata oluştu: %s",
+  "raws_visual_keybinder.action_result_message.failed_to_get_presets": "%s ön ayarı bulunamadı",
+  "key.raws_visual_keybinder.open_screen": "Görsel tuş atama ekranını aç",
+  "key.raws_visual_keybinder.switch_to_preset_2": "Ön ayar 2'ye geç",
+  "key.raws_visual_keybinder.switch_to_preset_1": "Ön ayar 1'e geç",
+  "key.raws_visual_keybinder.switch_to_preset_5": "Ön ayar 5'e geç"
+}

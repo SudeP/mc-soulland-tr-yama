@@ -1,0 +1,4 @@
+{
+  "commands.polymorph.conflicts.success": "%d olası çakışma bulundu. Daha fazla ayrıntı için logs/conflicts.log dosyasını kontrol edin.",
+  "commands.polymorph.conflicts.starting": "Tarif çakışmaları aranıyor..."
+}

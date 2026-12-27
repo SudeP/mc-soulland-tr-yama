@@ -1,0 +1,8 @@
+{
+  "jeioptimizations.toast.recipes": "Tarifler %s%%",
+  "jeioptimizations.toast.title": "JEI yükleniyor",
+  "jeioptimizations.finishing.hint": "Esc: oynamaya devam et, JEI arka planda tamamlanır",
+  "jeioptimizations.toast.search": "Arama dizini %s%%",
+  "jeioptimizations.finishing.title": "JEI tamamlanıyor…",
+  "jeioptimizations.finishing.progress": "%s%%"
+}

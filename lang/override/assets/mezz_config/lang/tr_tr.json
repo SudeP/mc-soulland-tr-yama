@@ -1,0 +1,20 @@
+{
+  "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds": "Değişiklik Bekleme Gecikmesi",
+  "mezz_config.config.logging": "Günlük Kaydı",
+  "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds.description": "Henüz var olmayan yapılandırma dizinlerini izlemeye başlamak için yapılacak denemeler arasındaki milisaniye süresi.",
+  "mezz_config.config.defaultValue": "Varsayılan Değer: %s",
+  "mezz_config.config.logging.logUntranslatedKeys.description": "Etkin dilde eksik olan kategori ve değer yerelleştirme anahtarlarını günlüğe kaydeder. Geliştirme ortamlarında varsayılan olarak etkindir.",
+  "mezz_config.config.name": "Ad: %s",
+  "mezz_config.config.requiresGameRestart": "Geçerli olması için oyunun yeniden başlatılması gerekir.",
+  "mezz_config.config.fileWatcher.enabled": "Otomatik Dosya İzleme",
+  "mezz_config.config.logging.logUntranslatedKeys": "Çevrilmemiş Anahtarları Günlüğe Kaydet",
+  "mezz_config.config.fileWatcher.enabled.description": "Yapılandırma dosyalarını otomatik olarak izler ve oyun dışında değiştirildiklerinde yeniden yükler.",
+  "mezz_config.config.description": "Açıklama: %s",
+  "mezz_config.config.requiresWorldRestart": "Geçerli olması için dünyanın yeniden başlatılması gerekir.",
+  "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds": "Eksik Dizin Yeniden Deneme Aralığı",
+  "mezz_config.config.fileWatcher": "Dosya İzleme",
+  "mezz_config.config.fileWatcher.description": "Otomatik yapılandırma dosyası izleme ve yeniden yükleme zamanlamasını kontrol eder.",
+  "mezz_config.config.valueValues": "Geçerli Değerler: %s",
+  "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds.description": "Değiştirilen yapılandırma dosyalarını yeniden yüklemeden önce son dosya sistemi olayından sonra beklenecek milisaniye süresi.",
+  "mezz_config.config.logging.description": "İsteğe bağlı MezzConfig tanılama günlüğünü kontrol eder."
+}

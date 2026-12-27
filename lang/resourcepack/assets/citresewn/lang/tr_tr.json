@@ -1,0 +1,20 @@
+{
+  "config.citresewn.cache_ms.ticks.1": "HER TİKTE",
+  "config.citresewn.broken_paths.tooltip": "Geçersiz kaynak yollarına sahip paketlerin yüklenmesine izin verir.\nSorunlara yol açabilir!",
+  "config.citresewn.cache_ms.tooltip": "CIT önbelleğinin ne sıklıkla yenileneceği.\nYüksek değerler daha fazla performans sağlar.\nDüşük değerler CIT'lerin daha hızlı güncellenmesini sağlar.\nGERÇEK ZAMANLI seçeneği önbelleği tamamen kaldırır ve\n eşyaların her karede CIT için kontrol edilmesine neden olur.",
+  "config.citresewn.mute_errors.title": "Yükleme hatalarını gizle",
+  "config.citresewn.citenchantment_scroll_multiplier.title": "CIT Büyüsü: Kaydırma Çarpanı",
+  "config.citresewn.enabled.tooltip": "CIT Resewn'ün kaynak paketlerinden CIT'leri yükleyip eklemesi",
+  "config.citresewn.title": "CIT Resewn Yapılandırması",
+  "config.citresewn.cache_ms.ticks.any": "HER %s TİKTE",
+  "config.citresewn.cache_ms.title": "Önbellek",
+  "pack.incompatible.broken_paths": "(Bozuk yollar içeriyor)",
+  "config.citresewn.cache_ms.ticks.0": "GERÇEK ZAMANLI",
+  "config.citresewn.mute_warns.title": "Yükleme uyarılarını gizle",
+  "config.citresewn.citenchantment_scroll_multiplier.tooltip": "Büyü CIT'leri tarafından eklenen parıltı dokularının kaydırma hızı için genel çarpan.",
+  "config.citresewn.mute_warns.tooltip": "CIT Resewn'ün CIT uyarılarını günlüğe kaydetmemesini sağlar",
+  "pack.incompatible.confirm.broken_paths": "Bu paket bozuk yollar içeriyor ve gelecekte desteği sonlandırılabilir. Bu uyarıyı kaldırmak için paket yapımcısıyla iletişime geçin. (~ CIT Resewn)",
+  "config.citresewn.mute_errors.tooltip": "CIT Resewn'ün CIT hatalarını günlüğe kaydetmemesini sağlar",
+  "config.citresewn.enabled.title": "Etkin",
+  "config.citresewn.broken_paths.title": "Kaynak paketlerinde bozuk yollara izin ver"
+}

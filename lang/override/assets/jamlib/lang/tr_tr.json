@@ -1,0 +1,20 @@
+{
+  "text.jamlib.renamed_2.5": "Modrinth",
+  "text.jamlib.renamed_2.3": "kötü amaçlı yazılım dağıtmak",
+  "text.jamlib.renamed_1": "Aşağıdaki mod dosyaları yeniden adlandırılmış — bu genellikle bir modun %s işaretidir.",
+  "config.jamlib.reset_tooltip": "Varsayılan Değere Sıfırla",
+  "text.jamlib.renamed_1.1": "izinsiz yeniden dağıtıldığının",
+  "text.jamlib.renamed_2.2": "mod geliştiricilerine zarar verir",
+  "text.jamlib.renamed_3.1": "Bunun yanlış bir uyarı olduğunu düşünüyorsanız lütfen mod geliştiricisiyle iletişime geçin",
+  "text.jamlib.renamed_2": "%s gibi siteler %s ve %s için kullanılabilir. Modlar resmi olarak %s ve %s üzerinde bulunabilir.",
+  "config.jamlib.within_range_tooltip": "Değer %d ile %d arasında olmalıdır",
+  "config.jamlib.edit_manually": "Elle Düzenle",
+  "config.jamlib.reset": "Sıfırla",
+  "config.jamlib.open": "Aç",
+  "config.jamlib.matches_regex_tooltip": "Değer şu düzenli ifadeyle eşleşmelidir: %s",
+  "text.jamlib.renamed_2.1": "9minecraft",
+  "text.jamlib.renamed_3": "Bu mesaj yalnızca bir kez gösterilecektir. %s.",
+  "text.jamlib.renamed_2.4": "CurseForge",
+  "config.jamlib.requires_restart_tooltip": "Bu değişikliğin geçerli olması için yeniden başlatma gerekir",
+  "config.jamlib.selection_screen_title": "%s için Yapılandırma Seç"
+}

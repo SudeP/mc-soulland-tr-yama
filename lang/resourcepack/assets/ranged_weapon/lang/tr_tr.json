@@ -1,0 +1,20 @@
+{
+  "item.minecraft.lingering_potion.effect.ranged_weapon.damage": "Kalıcı Menzilli Hasar İksiri",
+  "item.minecraft.splash_potion.effect.ranged_weapon.haste": "Patlayıcı Germe Hızı İksiri",
+  "item.minecraft.splash_potion.effect.ranged_weapon.damage": "Patlayıcı Menzilli Hasar İksiri",
+  "item.ranged_weapon.pull_time": "%1$s sn Germe Süresi",
+  "attribute.name.ranged_weapon.damage": "Menzilli Hasar",
+  "item.minecraft.potion.effect.ranged_weapon.haste": "Germe Hızı İksiri",
+  "item.minecraft.tipped_arrow.effect.ranged_weapon.damage": "Menzilli Hasar Oku",
+  "effect.ranged_weapon.haste.description": "Menzilli saldırı hızını artırır",
+  "item.minecraft.lingering_potion.effect.ranged_weapon.haste": "Kalıcı Germe Hızı İksiri",
+  "effect.ranged_weapon.damage": "Darbe",
+  "attribute.name.ranged_weapon.haste": "Germe Hızı",
+  "effect.ranged_weapon.haste": "Seri Atış",
+  "effect.ranged_weapon.damage.description": "Menzilli hasarı artırır",
+  "item.minecraft.tipped_arrow.effect.ranged_weapon.haste": "Germe Hızı Oku",
+  "attribute.name.ranged_weapon.pull_time": "sn Germe Süresi",
+  "item.minecraft.potion.effect.ranged_weapon.damage": "Menzilli Hasar İksiri",
+  "attribute.name.ranged_weapon.velocity": "Ok Hızı",
+  "item.modifiers.both_hands": "Elde Tutulduğunda:"
+}
