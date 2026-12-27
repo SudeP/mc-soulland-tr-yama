@@ -1,0 +1,14 @@
+{
+  "argument.flywheel_backend.id.unknown": "Bilinmeyen arka uç '%s'",
+  "command.flywheel.backend.get": "Geçerli Flywheel arka ucu '%s'",
+  "command.flywheel.backend.set": "Flywheel arka ucu artık '%s'",
+  "command.flywheel.backend.set.unavailable": "İstenen arka uç '%s' kullanılamıyor",
+  "command.flywheel.limit_updates.get.off": "Güncelleme sınırlaması şu an kapalı",
+  "command.flywheel.limit_updates.get.on": "Güncelleme sınırlaması şu an açık",
+  "command.flywheel.limit_updates.set.off": "Güncelleme sınırlaması artık kapalı",
+  "command.flywheel.limit_updates.set.on": "Güncelleme sınırlaması artık açık",
+  "command.flywheel.use_light_directions.get.off": "Işık yönleri kullanılmıyor",
+  "command.flywheel.use_light_directions.get.on": "Işık yönleri kullanılıyor",
+  "command.flywheel.use_light_directions.set.off": "Işık yönleri kapatıldı",
+  "command.flywheel.use_light_directions.set.on": "Işık yönleri açıldı"
+}

@@ -1,0 +1,11 @@
+{
+  "spruceui.reset": "Sıfırla",
+  "spruceui.gui.unbind": "Bağlamayı Kaldır",
+  "spruceui.narrator.separator": "%s ayırıcısı",
+  "spruceui.narration.toggle_switch": "Aç/Kapat Anahtarı: %s, durumu %s",
+  "spruceui.options.generic.fancy": "Süslü",
+  "spruceui.options.generic.fast": "Hızlı",
+  "spruceui.options.generic.fastest": "En Hızlı",
+  "spruceui.options.generic.simple": "Basit",
+  "spruceui.widget.separator": "Ayırıcı"
+}

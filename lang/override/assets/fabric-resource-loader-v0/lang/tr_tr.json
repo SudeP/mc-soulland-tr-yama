@@ -1,0 +1,7 @@
+{
+  "pack.description.modResources": "Mod kaynakları.",
+  "pack.source.fabricmod": "Fabric modu",
+  "pack.source.builtinMod": "yerleşik: %s",
+  "pack.name.fabricMod": "Fabric Modu \"%s\"",
+  "pack.name.fabricMods": "Fabric Modları"
+}

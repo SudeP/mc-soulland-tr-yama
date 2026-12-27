@@ -3,5 +3,5 @@
   "cos.command.clearcosarmor.success.multiple": "%s eşyaları, %s oyuncularının kozmetik zırh envanterinden silindi.",
   "cos.gui.buttoncos": "CosmeticArmor",
   "cos.gui.buttonnormal": "Normal",
-  "cos.key.opencosarmorinventory": "OpenCosmeticArmorInventory"
+  "cos.key.opencosarmorinventory": "Kozmetik Zırh Envanterini Aç"
 }

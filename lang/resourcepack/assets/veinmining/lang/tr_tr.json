@@ -53,7 +53,7 @@
   "gui.veinmining.config.maxBlocksPerLevel.name": "Büyü seviyesi başına azami damar kazım bloğu",
   "gui.veinmining.config.canApplyOnBooks.name": "Kitaplara uygulanabilir",
   "gui.veinmining.config.minEnchantabilityPerLevel.name": "Seviye başına gereken ek büyülenebilirlik",
-  "gui.veinmining.config.blocksList.description": "blocks ayarı \"CONFIG_LIST\" olarak seçilmişse damar kazımı yapılacak bloklar veya blok etiketleri.",
+  "gui.veinmining.config.blocksList.description": "blocks \"CONFIG_LIST\" ise damar kazma için bloklar veya blok etiketleri.",
   "gui.veinmining.config.blocksList.name": "Damar kazımı blok listesi",
   "gui.veinmining.config.rarity.name": "Nadirlik",
   "enchantment.veinmining.vein_mining": "Damar Kazımı",

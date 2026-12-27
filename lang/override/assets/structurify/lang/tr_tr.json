@@ -47,7 +47,7 @@
   "gui.structurify.structures.structure.flatness_check.mode.title": "Mod",
   "gui.structurify.structure_sets.separation.description": "Ayrım, aynı yapı kümesi (yapı grubu) içindeki yapılar arasındaki asgari yığın cinsinden mesafedir. Ayrım değeri aralık değerinden büyük olamaz.",
   "gui.structurify.structures.structure.allow_non_solid_blocks_in_flatness_check.title": "Katı olmayan bloklara izin ver",
-  "gui.structurify.structure_sets.salt.title": "Tuz (Salt)",
+  "gui.structurify.structure_sets.salt.title": "Tuz",
   "gui.structurify.structures.structure.override_global_flatness_check.title": "Genel ayarların üzerine yaz",
   "gui.structurify.structures.structures_group.description": "“%s” ad alanı için tüm yapıların listesi.",
   "gui.structurify.title": "Structurify yapılandırması",

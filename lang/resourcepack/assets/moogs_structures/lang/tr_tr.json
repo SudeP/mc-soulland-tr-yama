@@ -10,7 +10,7 @@
   "moogs_structures.config.universal_frequency": "Genel sıklık",
   "moogs_structures.config.category.structures": "Yapılar",
   "moogs_structures.config.enabled": "Etkin",
-  "moogs_structures.cloth_required.message": "Moog's Structure Lib yapılandırma ekranı Cloth Config API gerektirir. Oyun içinde yapılandırmak için kurun.",
+  "moogs_structures.cloth_required.message": "Moog's Structure Lib'in ayar ekranı Cloth Config API gerektirir. Oyun içinde ayarlamak için onu kur.",
   "moogs_structures.config.mod_frequency.tooltip": "Bu modun yapılarının ne kadar yaygın olduğu.",
   "moogs_structures.config.disabled": "Devre Dışı",
   "moogs_structures.config.preview": "Önizleme"

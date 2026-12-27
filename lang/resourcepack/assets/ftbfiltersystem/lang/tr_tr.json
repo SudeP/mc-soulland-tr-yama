@@ -8,7 +8,7 @@
   "ftbfiltersystem.gui.custom_data": "Ekstra Özel Veri:",
   "ftbfiltersystem.message.parse_failed": "Filtre ayrıştırma hatası: %s",
   "filter.ftbfiltersystem.only_one.tooltip": "Bileşik filtre: alt filtrelerinden tam olarak BİRİ eşleşirse bu filtre eşleşir.",
-  "ftbfiltersystem": "FTB Filter System",
+  "ftbfiltersystem": "FTB Filtre Sistemi",
   "filter.ftbfiltersystem.nbt.tooltip": "Bir eşyadaki NBT'yi tam veya esnek eşleştirme ile kontrol eder.\nTam: NBT birebir eşleşmelidir.\nEsnek: yalnızca burada belirtilen NBT alanları eşleşme için kontrol edilir.\nYönetici izinleriniz varsa, envanterinizde NBT içeren eşyalara tıklayarak mevcut NBT etiketlerini metin düzenleyicisine kopyalayabilirsiniz.",
   "ftbfiltersystem.gui.configure": "Yapılandır...",
   "filter.ftbfiltersystem.food_value.tooltip": "Bir eşyayı besin değerine göre eşleştirir (yenilenen yarım açlık birimi)\nYiyecek olmayan eşyaların besin değeri 0'dır",

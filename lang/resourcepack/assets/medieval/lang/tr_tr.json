@@ -11,7 +11,7 @@
   "itemGroup.medieval": "Orta Çağ",
   "text.autoconfig.medieval.option.autoRegenRadius": "Otomatik Yenileme Algılama Yarıçapı",
   "message.medieval.structure.regenerating": "%s yenileniyor...",
-  "text.autoconfig.medieval.option.cancelLevelsForPassives.@Tooltip[1]": "Yalnızca hem Autoleveling hem de Passive Skill Tree yüklüyse çalışır.",
+  "text.autoconfig.medieval.option.cancelLevelsForPassives.@Tooltip[1]": "Yalnızca Autoleveling ve Passive Skill Tree'nin ikisi de kuruluysa çalışır.",
   "item.medieval.town_portal_scroll.tooltip": "Yatağına veya yatağın yoksa dünya doğma noktasına ışınlanmak için odaklan. Bekleme süresi: 10 dakika",
   "text.autoconfig.medieval.option.structureWhitelist.blacklistedStructures.@Tooltip[1]": "Örnek: [\"minecraft:village\", \"minecraft:mineshaft\"]",
   "message.medieval.structure.success": "%s yenilendi.",

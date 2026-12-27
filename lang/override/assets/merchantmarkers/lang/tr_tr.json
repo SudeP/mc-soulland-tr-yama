@@ -1,5 +1,5 @@
 {
   "merchantmarkers.key.showMarkers": "Köylü İşaretlerini Göster",
-  "merchantmarkers.general.optifine_workaround_warning": "OptiFine, hızlı işleme olmadan gölgelendirici kullanırken Merchant Markers modunu bozar. Merchant Markers hızlı işleme seçeneğini etkinleştirdi.",
-  "merchantmarkers.key.categories.merchantMarkers": "Merchant Markers"
+  "merchantmarkers.general.optifine_workaround_warning": "Optifine, hızlı çizim olmadan gölgelendirici kullanılırken Tüccar İşaretçilerini bozar.  Merchant Markers hızlı çizim seçeneğini açtı.",
+  "merchantmarkers.key.categories.merchantMarkers": "Tüccar İşaretleri"
 }

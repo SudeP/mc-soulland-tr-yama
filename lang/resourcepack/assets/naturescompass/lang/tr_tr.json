@@ -40,8 +40,8 @@
   "string.naturescompass.name": "İsim",
   "string.naturescompass.high": "Yüksek",
   "string.naturescompass.samples": "Örnekler",
-  "_comment": "STRINGS - PRECIPITATION",
+  "_comment": "DİZGELER - YAĞIŞ",
   "string.naturescompass.selectBiome": "Biyom Şeç",
-  "string.naturescompass.biome": "Biome",
+  "string.naturescompass.biome": "Biyom",
   "string.naturescompass.rain": "Yağmur"
 }

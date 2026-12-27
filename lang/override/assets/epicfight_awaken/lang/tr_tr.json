@@ -14,7 +14,7 @@
   "skill.epicfight_awaken.wr_skill.tooltip7": "-[Kaçınma Takibi] §f Kaçınma Karşı Saldırısı + H",
   "skill.epicfight_awaken.wok_skill.tooltip5": "-[Ağır Saldırı] §f H H",
   "skill.epicfight_awaken.vulnerability_strike": "Zayıf Nokta Darbesi",
-  "skill.epicfight_awaken.darknight_pursuiters.tooltip_warning": "Uyarı: Normal Saldırı ve Ağır Saldırı şu anda aynı tuşa atanmış. Ağır Saldırıyı farklı bir tuşa atamanız şiddetle tavsiye edilir.",
+  "skill.epicfight_awaken.darknight_pursuiters.tooltip_warning": "Uyarı: Normal Saldırı ve Ağır Saldırı şu an aynı tuşa atanmış. Ağır Saldırıyı farklı bir tuşa atamanız şiddetle önerilir.",
   "skill.epicfight_awaken.unyielding_will.tooltip": "Ölümcül hasar almak üzereyken bu hasarı yok sayar, canının %40'ını yeniler ve kısa süreliğine 4. seviye Direnç etkisi kazanırsın.",
   "skill.epicfight_awaken.wr_skill.tooltip8": "-[Savunma Karşı Saldırısı] §f Savuşturma sonrası D",
   "skill.epicfight_awaken.focused_strike.tooltip": "Bir saldırı düşmana başarıyla isabet ettiğinde, %s saniye boyunca saldırı hızını %%%s artıran bir güçlendirme yükü kazanırsın; en fazla %s kez birikir.",
@@ -28,7 +28,7 @@
   "skill.epicfight_awaken.rof_skill.tooltip5": "-[Ağır Saldırı] §f H H",
   "skill.epicfight_awaken.darknight_pursuiters.tooltip7": "-[Toz Biçen] §f N N H",
   "skill.epicfight_awaken.darknight_pursuiters.tooltip10": "-[Düşen Gölge] §f Zıplama N H",
-  "skill.epicfight_awaken.darknight_pursuiters.tooltip9": "-[Gölge Atılışı] §f Koşu N H H H",
+  "skill.epicfight_awaken.darknight_pursuiters.tooltip9": "-[Gölge Atılımı] §f Atılma N H H H",
   "skill.epicfight_awaken.wok_skill.tooltip2-1": "-<N> %s  <H> %s  <D> %s",
   "skill.epicfight_awaken.wr_skill.tooltip4": "-[Normal Saldırı] §f N N N N",
   "skill.epicfight_awaken.wok_skill.tooltip4": "-[Normal Saldırı] §f N N N N N",
@@ -83,10 +83,10 @@
   "skill.epicfight_awaken.wr_skill.tooltip": "",
   "effect.epicfight_awaken.flame_enchant": "Alev Büyüsü",
   "skill.epicfight_awaken.darknight_pursuiters.tooltip3": "<Silah Yetenekleri>",
-  "skill.epicfight_awaken.rof_skill.tooltip6": "-[Kaçınma Karşı Saldırısı] §f H D",
+  "skill.epicfight_awaken.rof_skill.tooltip6": "-[Sıyrılma Karşılığı] §f H D",
   "skill.epicfight_awaken.rof_skill.tooltip": "",
-  "skill.epicfight_awaken.wok_skill.tooltip6": "-[Kaçınma Karşı Saldırısı] §f H D",
+  "skill.epicfight_awaken.wok_skill.tooltip6": "-[Sıyrılma Karşılığı] §f H D",
   "unlock.epicfight_awaken.thunder_punishment": "Üretildi",
   "skill.epicfight_awaken.rof_skill.tooltip2-1": "-<N> %s  <H> %s  <D> %s",
-  "skill.epicfight_awaken.wr_skill.tooltip6": "-[Kaçınma Karşı Saldırısı] §f H D"
+  "skill.epicfight_awaken.wr_skill.tooltip6": "-[Sıyrılma Karşılığı] §f H D"
 }

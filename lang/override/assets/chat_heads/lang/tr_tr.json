@@ -22,7 +22,7 @@
   "text.autoconfig.chat_heads.option.senderDetection.HEURISTIC_ONLY": "Yalnızca Sezgisel",
   "text.autoconfig.chat_heads.title": "Chat Heads",
   "text.autoconfig.chat_heads.option.drawShadow": "Gölge Çiz",
-  "text.autoconfig.chat_heads.option.renderPosition.@Tooltip": "Where -e render  chat heads\n\nNote: \"Before İsim\" may be incompatible ile certain mods.\niçiçinde Caxton ve Modern UI, \"Before Line\" -ecek automatically be used.",
+  "text.autoconfig.chat_heads.option.renderPosition.@Tooltip": "Sohbet kafalarının nerede çizileceği\n\nNot: \"Addan Önce\" bazı modlarla uyumsuz olabilir.\nCaxton ve Modern UI için otomatik olarak \"Satırdan Önce\" kullanılır.",
   "text.autoconfig.chat_heads.option.explanation": "\"UUID'ler\"? \"Sezgisel Yöntemler\"?",
   "text.autoconfig.chat_heads.option.senderDetection.UUID_ONLY": "Yalnızca UUID",
   "text.autoconfig.chat_heads.option.offsetNonPlayerText": "Oyuncu olmayan sohbet metnini hizala",

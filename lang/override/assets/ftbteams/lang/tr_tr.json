@@ -62,7 +62,7 @@
   "ftbteams.ranks.member": "Üye",
   "ftbteams.api_override": "Bu mod paketinde yalnızca envanterdeki 'Takımım' düğmesinden parti oluşturabilirsin!",
   "ftbteams.team_type.party": "Parti Takımı",
-  "ftbteams.missing_data": "Takım verileri sunucudan alınamadı!\nFTB Teams düzgün çalışmayacaktır.\nHatalar için sunucu günlüğünü kontrol et ve sunucunun çevrimiçi (online) modda olduğundan emin ol.",
+  "ftbteams.missing_data": "Sunucudan takım verisi alınmadı!\nFTB Teams düzgün çalışmayacak.\nSunucu günlüğünde hatalara bak ve sunucunun çevrimiçi modda olduğundan emin ol.",
   "ftbteams.team_not_found": "'%s' takımı bulunamadı!",
   "ftbteams.ranks.invited": "Davetli",
   "ftbteams.already_in_party": "Zaten bir partidesin!",

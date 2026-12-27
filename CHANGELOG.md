@@ -1,5 +1,21 @@
 # Sürüm geçmişi
 
+## 1.1.0 - 2026-12-27
+Aşağıdaki aşamalar tek sürümde toplandı; ara halleri ayrıca saklanmadı.
+
+**Bozuk ve eksik çeviriler**
+- Eksik kalan satırlar dolduruldu.
+- Kelime kelime değiştirilmiş, yarı İngilizce metinler baştan çevrildi.
+- İngilizceyle aynı kalan metinler elden geçirildi.
+- Karışmış renk kodları (`§`), kaybolan `%s` yer tutucuları ve harf hataları düzeltildi.
+
+**Adlar ve terimler**
+- Silah, eşya ve yetenek adları Türkçeleştirildi (ör. *Scourge Of The Sands* → *Kumların Belası*). Özel isimler korundu.
+
+**Irk ve sınıf metinleri**
+- Datapack içinde İngilizce kalan ırk, güç ve sınıf metinleri çevrildi.
+- Irk anlamındaki "Köken" sözcüğü "Irk" yapıldı.
+
 ## 1.0.0 - 2026-12-27
 İlk Türkçe yama:
 - Mod dil dosyalarının Türkçesi (kaynak paketi) ve Soulrend'e özel `tr_tr.json` dosyaları.

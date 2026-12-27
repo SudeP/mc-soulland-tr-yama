@@ -1,6 +1,6 @@
 {
-  "enchantment.deeperdarker.catalysis.desc": "Spreads sculk when mobs are killed.",
-  "enchantment.deeperdarker.sculk_smite.desc": "Increases Hasar against sculk mobs such as Shattered and the Warden.",
-  "enchantment.toughasnails.thermal_tuning.desc": "Neutralizes climate effects.",
-  "enchantment.toughasnails.water_cleansing.desc": "Purifies collected Su."
+  "enchantment.deeperdarker.catalysis.desc": "Yaratıklar öldürüldüğünde sculk yayar.",
+  "enchantment.deeperdarker.sculk_smite.desc": "Parçalanmış ve Warden gibi sculk yaratıklarına karşı hasarı artırır.",
+  "enchantment.toughasnails.thermal_tuning.desc": "İklim etkilerini etkisizleştirir.",
+  "enchantment.toughasnails.water_cleansing.desc": "Toplanan suyu arıtır."
 }

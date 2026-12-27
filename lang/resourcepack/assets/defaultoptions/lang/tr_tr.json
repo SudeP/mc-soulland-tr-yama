@@ -1,7 +1,7 @@
 {
   "config.defaultoptions.defaultResourcePacks": "Varsayılan Kaynak Paketleri",
   "config.defaultoptions.lockDifficulty": "Zorluğu Kilitle",
-  "config.defaultoptions.lockDifficulty.tooltip": "Yeni dünyaların zorluğu belirli bir varsayılana kilitlenecekse true olarak ayarlayın. Bu, oyuncular tarafından harici araçlar olmadan açılamaz! Muhtemelen kötü bir fikir. Tavsiye etmem. Bu seçeneği neden ekliyorum ki?",
+  "config.defaultoptions.lockDifficulty.tooltip": "Yeni dünyaların zorluğu belirli varsayılanda kilitlenecekse true yap. Oyuncular dış araçlar olmadan kilidi açamaz! Muhtemelen kötü fikir. Tavsiye etmem. Bu seçeneği neden ekliyorum ki?",
   "config.defaultoptions.defaultResourcePacks.tooltip": "İlk çalıştırmada varsayılan olarak etkinleştirilecek kaynak paketi kimlikleri.",
   "config.defaultoptions.defaultDifficulty.tooltip": "Yeni oluşturulan dünyalar için seçilen varsayılan zorluk.",
   "config.defaultoptions.title": "Varsayılan Seçenekler",

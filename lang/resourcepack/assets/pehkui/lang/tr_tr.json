@@ -78,7 +78,7 @@
   "pehkui.configgui.scale_limits.motion.maximum": "pehkui:motion ölçek türü için maksimum değer",
   "commands.pehkui.scale.get.fraction.message": "Ölçek: %s (1/%s)",
   "commands.pehkui.scale.easing.default": "Yumuşatma: varsayılan (%s)",
-  "pehkui.configgui.minimumCameraDepth": "Projeksiyon matrisinin kamera derinliği için minimum değer. Vanilla varsayılanı 0.05'tir",
+  "pehkui.configgui.minimumCameraDepth": "İzdüşüm matrisinin kamera derinliği için en küçük değer. Vanilla varsayılanı 0.05",
   "pehkui.configgui.scale_limits.health.minimum": "pehkui:health ölçek türü için minimum değer",
   "pehkui.configgui.scaledAttack": "Saldırı hasarı ölçeklerinin etkinleştirilip etkinleştirilmeyeceği",
   "pehkui.configgui.scaledDefense": "Savunma ölçeğinin etkinleştirilip etkinleştirilmeyeceği",

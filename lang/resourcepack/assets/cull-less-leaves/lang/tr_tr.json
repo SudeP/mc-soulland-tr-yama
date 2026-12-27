@@ -3,7 +3,7 @@
   "cull-less-leaves.sodium.option.enabled": "Yaprakları Gizle",
   "cull-less-leaves.sodium.option.depth": "Yaprak Gizleme Derinliği",
   "cull-less-leaves.option.depth": "Derinlik",
-  "cull-less-leaves.title": "Cull daha az Leaves",
+  "cull-less-leaves.title": "Daha Az Yaprak Ayıklama",
   "cull-less-leaves.option.depth.tooltip": "Yaprakların iç kısmı gizlenmeden önce gösterilecek yaprak katmanı sayısı.\n1 = En hızlı ama en az güzel görünen.\n2 = Önerilen.\n4 = En yavaş ama en güzel görünen.",
   "cull-less-leaves.option.enabled": "Etkin"
 }

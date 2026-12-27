@@ -1,0 +1,12 @@
+{
+  "modmenu.descriptionTranslation.trender": "CottonMC LibGui tabanlı çok sürümlü çizim kütüphanesi",
+  "text.trender.tab.general_options": "Seçenekler",
+  "text.trender.style": "Arayüz Stili",
+  "text.trender.style.tooltip": "tr7zw'nin tüm modları için arayüz stilini değiştirir.",
+  "text.trender.style.MODERN": "Modern",
+  "text.trender.style.MODERN_DARK": "Modern Koyu",
+  "text.trender.style.VANILLA_OLD": "Eski Vanilla",
+  "text.trender.style.VANILLA_MODERN": "Modern Vanilla",
+  "text.trender.sendstacktraces": "Hata İzlerini Gönder",
+  "text.trender.sendstacktraces.tooltip": "Açıkken, günlüklerde veya oyun çökmelerinde tr7zw modlarına atıf içeren hata izleri, hataların daha hızlı düzeltilmesi için Sentry (Sentry.io) üzerinden mod yazarına gönderilir. Kişisel bilgi toplanmaz veya gönderilmez. (Açtıktan sonra oyunu yeniden başlat)"
+}

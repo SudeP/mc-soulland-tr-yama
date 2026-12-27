@@ -41,7 +41,7 @@
   "configured.gui.select_world": "Dünya Seç",
   "configured.gui.reset": "Sıfırla",
   "configured.gui.request.invalid_config_type": "Bu yapılandırmayı isteyemezsiniz",
-  "configured.gui.info": "Bu menü Configured tarafından dinamik olarak oluşturuldu. Bu modun CurseForge sayfasını açmak için buraya tıklayın!",
+  "configured.gui.info": "Bu menü Configured tarafından dinamik olarak oluşturuldu. Bu modun CurseForge sayfasını açmak için tıkla!",
   "configured.gui.edit": "Düzenle",
   "configured.gui.close": "Kapat",
   "configured.parser.not_a_number": "Girilen metin geçerli bir sayı değil",

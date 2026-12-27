@@ -1,0 +1,7 @@
+{
+  "fabric-registry-sync-v0.unknown-remote.title.singular": "Bu istemcinin tanımadığı bir kayıt girdisi alındı.\n",
+  "fabric-registry-sync-v0.unknown-remote.title.plural": "Bu istemcinin tanımadığı %d kayıt girdisi alındı.\n",
+  "fabric-registry-sync-v0.unknown-remote.subtitle.1": "Bu genelde istemci ile sunucunun mod listesi uyuşmadığında olur.",
+  "fabric-registry-sync-v0.unknown-remote.subtitle.2": " Ayrıntılar için istemci günlüklerine bak.\nŞu kayıt ad alanları ilgili olabilir:\n\n",
+  "fabric-registry-sync-v0.unknown-remote.footer": "Ve %d tane daha..."
+}

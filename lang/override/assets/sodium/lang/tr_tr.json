@@ -61,7 +61,7 @@
   "sodium.options.always_defer_chunk_updates.name": "Yığın Güncellemelerini Her Zaman Ertele",
   "sodium.options.use_entity_culling.tooltip": "Etkinleştirilirse, görünür yığınların hiçbirinde bulunmadığı belirlenen varlıklar işleme sırasında atlanır. Bu, yer altında veya duvarların arkasında bulunan varlıkların işlenmesini önleyerek performansı artırmaya yardımcı olabilir.",
   "sodium.option_impact.varies": "Değişken",
-  "sodium.options.use_compact_vertex_format.tooltip": "Etkinleştirilirse, yığınları işlemek için daha kompakt bir köşe biçimi kullanılır. Bu, özellikle dahili grafik kartlarında grafik belleği kullanımını ve bant genişliği gereksinimlerini önemli ölçüde azaltabilir; ancak konum ve doku koordinatı özniteliklerinin hassasiyetini azalttığı için bazı kaynak paketlerinde z-fighting sorununa yol açabilir. Oculus yüklüyse bunu devre dışı bırakmanın bir etkisi yoktur.",
+  "sodium.options.use_compact_vertex_format.tooltip": "Açıkken chunk çiziminde daha sıkı bir köşe (vertex) biçimi kullanılır. Bu, özellikle tümleşik ekran kartlarında grafik belleği ve bant genişliği gereksinimini epey azaltabilir, ancak konum ve doku koordinatı hassasiyetini düşürdüğü için bazı kaynak paketlerinde z çakışmasına yol açabilir. Oculus kuruluysa bunu kapatmanın etkisi yoktur.",
   "sodium.options.leaves_quality.name": "Yapraklar",
   "sodium.options.brightness.tooltip": "Oyunun parlaklığını (gama) kontrol eder."
 }

@@ -15,7 +15,7 @@
   "screen.familiarslib.multi_selection_curio.instructions": "Yoldaşları seçmek/seçimi kaldırmak için tıkla (Azami: 10)",
   "screen.familiarslib.multi_selection_curio": "Yoldaş Seçimi",
   "ui.familiarslib.familiar_storage_screen.wander_mode": "Gezinme Modu",
-  "tooltip.familiarslib.totem": "Bir yoldaşı kendine bağlamak için üzerinde kullanılabilen küçük bir totem",
+  "tooltip.familiarslib.totem": "Bir yoldaşa kullanılarak onu kendisine bağlayabilen küçük bir totem",
   "item.familiarslib.familiar_spellbook.desc": "Kuşanıldığında, bu büyü kitabı seni evcilleştirilmiş yoldaşlarına bağlayarak büyü niteliklerini onlarla paylaşmanı sağlar.",
   "key.familiarslib.summoning_key": "Yoldaşı Çağır / Geri Gönder",
   "ui.familiarslib.familiar_storage_screen.storage_familiars": "Depolanan Yoldaşlar (%d/%d)",

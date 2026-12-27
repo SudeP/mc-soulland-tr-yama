@@ -24,5 +24,5 @@
   "passablefoliage.config.fallDamageThreshold.desc": "Yaprakların içine düşerken bir oyuncunun veya yaratığın hasar almadan önce düşmesi gereken (blok) mesafesi",
   "passablefoliage.config.fallDamageReduction": "Düşme Hasarı Azaltma",
   "passablefoliage.config.modules.enchantment": "Büyü",
-  "passablefoliage.config.fallDamageReduction.desc": "Yaprakların içine düşerken alınan hasarda normal hasarın yüzdesi"
+  "passablefoliage.config.fallDamageReduction.desc": "Yaprakların üzerine düşerek hasar alındığında normal hasarın yüzde kaçının alınacağı"
 }

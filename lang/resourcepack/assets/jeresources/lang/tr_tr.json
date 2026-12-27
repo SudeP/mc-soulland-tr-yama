@@ -36,7 +36,7 @@
   "jer.of": "/",
   "jer.lightLevel": "Işık Seviyesi",
   "jer.config.showDevData.description": "Çoğunlukla paket geliştiricileri içindir. Yığın başına ortalama blok sayısı, varlık kimlikleri ve benzeri özellikleri içerir",
-  "_comment": "#Moon Phases",
+  "_comment": "#Ay Evreleri",
   "jer.powered.text": "Elektrikliyken",
   "jer.onBlock.text": "%s üzerinde",
   "jer.dungeon.village_butcher": "Köy Kasabı",
