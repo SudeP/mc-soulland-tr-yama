@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## 1.3.0 - 2026-12-28
+- İsteğe bağlı `kapi_duzeltme.ps1`: çift Create sürgülü kapısına sağ tıklayınca oluşan çökme giderildi.
+
 ## 1.2.0 - 2026-12-27
 - İsteğe bağlı `tuslar.ps1`: çakışan tuşlar yeniden dağıtıldı, ırk yeteneklerine tuş atandı.
 

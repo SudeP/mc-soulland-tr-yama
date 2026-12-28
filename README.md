@@ -106,6 +106,30 @@ Tuş adları Türkçe Q klavyeye göredir:
 Orta tuş yalnızca kilitlenmeye bırakılır; zindan ayarları, Just Zoom ayarları, araç çubuğu kaydet/yükle ve gökyüzü hata ayıklama tuşları boşaltılır.
 Elde tutulan silaha göre çalışan bazı tuşlar (Z X C B V, fare yan tuşları, 1 2 3) bilerek paylaşımlı bırakıldı.
 
+## Çift kapıda çökme düzeltmesi (isteğe bağlı)
+
+Yan yana duran iki Create sürgülü kapısına sağ tıklayınca oyun çökebiliyor. Bu çeviriden bağımsız bir modpaketi hatasıdır:
+Epic Fight, sağ tık aynı zamanda savunma tuşu olduğunda kapıyı önce sahte bir dünyada dener, iki kapı da birbirini sonsuza kadar açmaya çalışır.
+
+Oyunu kapatıp çalıştırın:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\kapi_duzeltme.ps1
+```
+
+Geri almak için:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\kapi_duzeltme.ps1 -GeriAl
+```
+
+Oyun başka bir klasördeyse sonuna `-Minecraft "D:\Oyunlar\Soulrend"` ekleyin.
+
+- Diğer adımlardan farklı olarak bu betik bir mod dosyasını (`epic-fight-20.14.17-mc1.20.1-forge.jar`) değiştirir; yalnızca bu sürümde çalışır.
+- İlk hali `.minecraft\epicfight-yedek` klasörüne yedeklenir. `uninstall.ps1` bu düzeltmeyi geri almaz.
+- Epic Fight ayarlarındaki `key_conflict_resolve_scope` değeri `NONE` (modpaketinde öyle) ise davranış aynı kalır. Değiştirdiyseniz bu seçenek artık etkisiz olur.
+- Ağda oynuyorsanız her bilgisayarda ayrı ayrı çalıştırın.
+
 ## Sorun giderme
 
 - **Hâlâ İngilizce:** Oyunda *Seçenekler → Dil → Türkçe*, *Kaynak Paketleri*nde `Soulrend_Turkce_Yama` etkin olmalı.
