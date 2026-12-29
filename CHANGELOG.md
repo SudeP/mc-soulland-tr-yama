@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## 1.4.0 - 2026-12-29
+- İsteğe bağlı `efekt_duzeltme.ps1`: Rapid Retreat yeteneği olan oyuncu çizilirken oluşan çökme giderildi.
+
 ## 1.3.0 - 2026-12-28
 - İsteğe bağlı `kapi_duzeltme.ps1`: çift Create sürgülü kapısına sağ tıklayınca oluşan çökme giderildi.
 

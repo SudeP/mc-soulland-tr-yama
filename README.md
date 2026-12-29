@@ -130,6 +130,29 @@ Oyun başka bir klasördeyse sonuna `-Minecraft "D:\Oyunlar\Soulrend"` ekleyin.
 - Epic Fight ayarlarındaki `key_conflict_resolve_scope` değeri `NONE` (modpaketinde öyle) ise davranış aynı kalır. Değiştirdiyseniz bu seçenek artık etkisiz olur.
 - Ağda oynuyorsanız her bilgisayarda ayrı ayrı çalıştırın.
 
+## Rapid Retreat çökmesi düzeltmesi (isteğe bağlı)
+
+Ağda oynarken, diğer oyuncuda **Rapid Retreat** yeteneği (Epic Fight Dawn Day eklentisi) varsa oyun onu çizerken çökebiliyor.
+Bu da çeviriden bağımsız bir mod hatasıdır. Betik yalnızca yeteneğin yeşil parıltısını kapatır; yetenek aynen çalışır.
+
+Oyunu kapatıp çalıştırın:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\efekt_duzeltme.ps1
+```
+
+Geri almak için:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\efekt_duzeltme.ps1 -GeriAl
+```
+
+Oyun başka bir klasördeyse sonuna `-Minecraft "D:\Oyunlar\Soulrend"` ekleyin.
+
+- Bu betik bir mod dosyasını (`EpicfightDawnDay-20.15.1.20.1.jar`) değiştirir; yalnızca bu sürümde çalışır.
+- İlk hali `.minecraft\dawnday-yedek` klasörüne yedeklenir. `uninstall.ps1` bu düzeltmeyi geri almaz.
+- Ağda oynuyorsanız her bilgisayarda ayrı ayrı çalıştırın.
+
 ## Sorun giderme
 
 - **Hâlâ İngilizce:** Oyunda *Seçenekler → Dil → Türkçe*, *Kaynak Paketleri*nde `Soulrend_Turkce_Yama` etkin olmalı.
