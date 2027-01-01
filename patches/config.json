@@ -1128,5 +1128,7 @@
 "config/paxi/datapacks/soulrend_skilltree/data/skilltree/skills/warrior_berserker_agile.json":[[37,"9eb631618270","\"Dikkate Değer\""],[49,"baa708e1a9fe","\"Elde iki elli silah varken eksik her %25 can başına +%2,5 Saldırı Hızı\""]],
 "config/paxi/datapacks/soulrend_skilltree/data/skilltree/skills/warrior_berserker_bloodthirsty.json":[[29,"9eb631618270","\"Dikkate Değer\""]],
 "config/paxi/datapacks/soulrend_skilltree/data/skilltree/skills/warrior_berserker_resilient.json":[[37,"9eb631618270","\"Dikkate Değer\""],[49,"1ddb786a7dc5","\"Elde iki elli silah varken +%30 Kritik Hasarı\""]],
-"config/paxi/datapacks/soulrend_skilltree/data/skilltree/skills/warrior_berserker_shred.json":[[37,"9eb631618270","\"Dikkate Değer\""],[49,"20c2ca09dfd3","\"Elde iki elli silah varken +%50 Saldırı Hasarı\""]]
+"config/paxi/datapacks/soulrend_skilltree/data/skilltree/skills/warrior_berserker_shred.json":[[37,"9eb631618270","\"Dikkate Değer\""],[49,"20c2ca09dfd3","\"Elde iki elli silah varken +%50 Saldırı Hasarı\""]],
+"config/ftbquests/quests/reward_tables/crops_of_the_wild_and_more.snbt":[[14,"e20337e83144","\"Yaban Ürünleri ve Fazlası\""]],
+"config/fancymenu/customization/title_screen_layout.txt":[[754,"58bf227e6f42","Diyarları Terk Et"]]
 }

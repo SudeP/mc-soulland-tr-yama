@@ -1,5 +1,9 @@
 # Sürüm geçmişi
 
+## 1.6.1 - 2027-01-01
+- Düzeltme: Simply Swords başarım ve codex dosyaları eski sürümlerde kelime kelime otomatik çeviriyle bozuk üretiliyordu; artık yalnızca düzgün çeviri (soulrend_tr_gomulu) kullanılıyor, eski bozuk dosyalar kurulumda temizleniyor.
+- Ana menü "Abandon the Realms" -> "Diyarları Terk Et"; FTB Quests ödül tablosu başlığı Türkçeleştirildi.
+
 ## 1.6.0 - 2027-01-01
 - Yetenek Ağacı (O tuşu) Türkçeleştirildi: yetenek açıklamaları, başlıklar ve sınır etiketleri (Soulrend skilltree datapack'i, 514 dosya). Etiketler hem yeteneklerde hem ağaç sınır tanımlarında birlikte değiştirildi.
 

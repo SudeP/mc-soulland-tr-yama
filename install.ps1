@@ -144,6 +144,8 @@ Write-Host "4/5 Mod içi metinler..."
 $jars = @{}
 $noJar = @{}
 $override = 'config\paxi\datapacks\soulrend_tr_override'
+# Eski sürümlerin bozuk Simply Swords dosyalarını temizle (artık soulrend_tr_gomulu içinde)
+if (-not $DryRun) { foreach ($d in 'advancements','renderable_codex') { $old = "$mc\$override\data\simplyswords\$d"; if (Test-Path -LiteralPath $old) { Remove-Item -LiteralPath $old -Recurse -Force } } }
 foreach ($p in (Read-Json "$repo\patches\jar.json").PSObject.Properties) {
   $jarName = $p.Value.jar
   if (-not $jars.ContainsKey($jarName)) {
