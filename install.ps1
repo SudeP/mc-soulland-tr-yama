@@ -75,11 +75,27 @@ function Edit-Text([string]$name, [string]$text, $ops) {
 }
 function Read-Json([string]$path) { [IO.File]::ReadAllText($path, $utf8) | ConvertFrom-Json }
 
+# Mod jar'ından bir dosyanın metnini okur (jar'lar değiştirilmez); yoksa $null
+$script:jarCache = @{}
+function Get-JarText([string]$jar, [string]$entry) {
+  if (-not $script:jarCache.ContainsKey($jar)) {
+    $p = "$mc\mods\$jar"
+    $script:jarCache[$jar] = if (Test-Path -LiteralPath $p) { [IO.Compression.ZipFile]::OpenRead($p) } else { $null }
+  }
+  $z = $script:jarCache[$jar]
+  $e = if ($z) { $z.GetEntry($entry) }
+  if (-not $e) { return $null }
+  $r = New-Object IO.StreamReader($e.Open(), $utf8)
+  $t = $r.ReadToEnd(); $r.Dispose(); $t
+}
+$gomulu = Read-Json "$repo\patches\gomulu.json"
+$script:gomMissing = 0
+
 Write-Host "Hedef: $mc"
 if ($DryRun) { Write-Host "DENEME modu: hiçbir dosya yazılmayacak." -ForegroundColor Yellow }
 
 # 1) Kaynak paketi (zip, yollar "/" ile)
-Write-Host "1/5 Kaynak paketi..."
+Write-Host "1/5 Kaynak paketi (kitaplar dahil)..."
 $zipRel = 'resourcepacks\Soulrend_Turkce_Yama.zip'
 if (-not $DryRun) {
   Save-Target $zipRel
@@ -90,6 +106,15 @@ if (-not $DryRun) {
   foreach ($f in Get-ChildItem -LiteralPath $src -Recurse -File) {
     $entry = $f.FullName.Substring($src.Length + 1).Replace('\', '/')
     [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, $f.FullName, $entry)
+  }
+  # Patchouli kitapları ve benzeri: modun kendi dosyasından Türkçe üretilir (paketin içine)
+  foreach ($p in $gomulu.PSObject.Properties) {
+    if ($p.Value.dest -ne 'rp') { continue }
+    $text = Get-JarText $p.Value.jar $p.Value.src
+    if ($null -eq $text) { $script:gomMissing++; continue }
+    $e = $zip.CreateEntry($p.Name)
+    $w = New-Object IO.StreamWriter($e.Open(), $utf8)
+    $w.Write((Edit-Text $p.Value.src $text $p.Value.ops)); $w.Dispose()
   }
   $zip.Dispose(); $stream.Dispose()
 }
@@ -134,6 +159,19 @@ foreach ($p in (Read-Json "$repo\patches\jar.json").PSObject.Properties) {
 }
 foreach ($z in $jars.Values) { if ($z) { $z.Dispose() } }
 Write-Target "$override\pack.mcmeta" ([IO.File]::ReadAllText("$repo\patches\override.pack.mcmeta", $utf8))
+
+# 4b) Gömülü mod metinleri (advancement, boss adları, kitap makroları): ayrı datapack
+Write-Host "4b) Gömülü mod metinleri..."
+$gdp = 'config\paxi\datapacks\soulrend_tr_gomulu'
+foreach ($p in $gomulu.PSObject.Properties) {
+  if ($p.Value.dest -ne 'dp') { continue }
+  $text = Get-JarText $p.Value.jar $p.Value.src
+  if ($null -eq $text) { $script:gomMissing++; continue }
+  Write-Target "$gdp\$($p.Name.Replace('/', '\'))" (Edit-Text $p.Value.src $text $p.Value.ops)
+}
+Write-Target "$gdp\pack.mcmeta" '{"pack":{"pack_format":15,"description":"Soulrend Turkce: gomulu metin cevirileri"}}'
+foreach ($z in $script:jarCache.Values) { if ($z) { $z.Dispose() } }
+if ($script:gomMissing) { Write-Warning "Gömülü metinlerde $script:gomMissing dosya bulunamadı (mod sürümü farklı olabilir)." }
 
 # 5) Oyun ayarları
 Write-Host "5/5 options.txt..."

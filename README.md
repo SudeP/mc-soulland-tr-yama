@@ -68,6 +68,7 @@ ardından kurulum komutunu yeniden çalıştırın.
 | Soulrend dil dosyaları | `config\paxi\resourcepacks\soulrend_lang` | `tr_tr.json` dosyaları kopyalanır |
 | Datapack, görev, menü | `config\paxi\datapacks`, `config\ftbquests`, `config\fancymenu` | sizdeki dosyalarda yalnızca ilgili metinler değiştirilir |
 | Mod içi metinler | `config\paxi\datapacks\soulrend_tr_override` | sizdeki mod jar'larından okunup Türkçesi üretilir; jar'lar değişmez |
+| Gömülü mod metinleri | `config\paxi\datapacks\soulrend_tr_gomulu` ve kaynak paketi | advancement, boss adları, Origins ipuçları ve 4 Patchouli kitabı (Apotheosis, Iron's, Samurai, Simply Swords) sizdeki mod jar'larından Türkçeleştirilir |
 | Ayar | `options.txt` | dil `tr_tr` yapılır, paket etkinleştirilir |
 
 Değişen her dosyanın ilk hali `.minecraft\soulland-tr-backup` klasörüne yedeklenir.
