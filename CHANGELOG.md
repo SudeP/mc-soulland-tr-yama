@@ -1,9 +1,11 @@
 # Sürüm geçmişi
 
+## 1.5.1 - 2027-01-01
+- Rebalance datapack'indeki 4 miniboss dosyasının (Honeyed Archer, Undead Knight, Fast Enderman, Withering Archer) adı da Türkçeleştirildi. Dosyalar yerinde yamalandığı için denge ayarları değişmez.
+
 ## 1.5.0 - 2027-01-01
 - Gömülü mod metinleri Türkçeleştirildi: Simply Swords advancement'ları, Goblin ipuçları, Apotheosis ve Apotheotic Additions miniboss adları, Soulrend Past adları, Epicfied codex başlıkları, The Outer End ipuçları, Loot Journal temaları.
 - Dört Patchouli kitabı Türkçeleştirildi (Apotheosis, Iron's Spellbooks, Samurai Dynasty, Simply Swords; yaklaşık 830 metin).
-- Rebalance datapack'inin değiştirdiği 4 miniboss dosyası (Honeyed Archer, Undead Knight, Fast Enderman, Withering Archer) denge ayarlarını bozmamak için atlandı.
 - Yeni dosya: `patches\gomulu.json`. Yalnızca Türkçe metinler ve İngilizce metnin özeti tutulur; kurulum betiği asıl dosyayı sizdeki mod jar'ından okur.
 
 ## 1.4.0 - 2026-12-29
