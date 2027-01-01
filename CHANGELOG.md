@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## 1.7.1 - 2027-01-02
+- Kaşifin Pusulası (Explorer's Compass) yapı listesi: 680 yapı, yapı grubu ve boyut adı Türkçeleştirildi (soulrend_structures dil dosyası). Adlar, yapı kimliklerinden kelime sözlüğüyle üretildi.
+
 ## 1.7.0 - 2027-01-02
 - Yeni (isteğe bağlı): jar_metin_yama.ps1 — 20 modun Java koduna gömülü ~220 metni (eşya açıklamaları, uyarı mesajları) Türkçeleştirir. Jar'ları yedekleyerek değiştirir, -GeriAl ile geri alınır.
 - Apotheosis arayüzünde Quanta/Arcana -> Kuanta/Arkana (kitaplarla tutarlı).
