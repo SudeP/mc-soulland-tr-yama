@@ -1,5 +1,9 @@
 # Sürüm geçmişi
 
+## 1.7.0 - 2027-01-02
+- Yeni (isteğe bağlı): jar_metin_yama.ps1 — 20 modun Java koduna gömülü ~220 metni (eşya açıklamaları, uyarı mesajları) Türkçeleştirir. Jar'ları yedekleyerek değiştirir, -GeriAl ile geri alınır.
+- Apotheosis arayüzünde Quanta/Arcana -> Kuanta/Arkana (kitaplarla tutarlı).
+
 ## 1.6.1 - 2027-01-01
 - Düzeltme: Simply Swords başarım ve codex dosyaları eski sürümlerde kelime kelime otomatik çeviriyle bozuk üretiliyordu; artık yalnızca düzgün çeviri (soulrend_tr_gomulu) kullanılıyor, eski bozuk dosyalar kurulumda temizleniyor.
 - Ana menü "Abandon the Realms" -> "Diyarları Terk Et"; FTB Quests ödül tablosu başlığı Türkçeleştirildi.

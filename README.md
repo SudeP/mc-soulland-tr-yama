@@ -167,3 +167,25 @@ Hatalı ya da eksik çeviri görürseniz ekran görüntüsüyle bir [issue](http
 Gayriresmî bir hayran çalışmasıdır; Mojang, Microsoft, modpaketi ya da mod geliştiricileriyle bağlantısı yoktur.
 Özgün metinlerin ve adların hakları sahiplerine aittir. Depo mod dosyası ve modpaketi dosyası dağıtmaz, yalnızca Türkçe karşılıkları içerir.
 Betikler ve çeviri katkıları [LICENSE](LICENSE) (Apache 2.0) altındadır.
+
+## İsteğe bağlı: mod kodundaki gömülü metinler (`jar_metin_yama.ps1`)
+
+Bazı modlar metni dil dosyasına değil doğrudan Java koduna yazar (eşya açıklamaları, uyarı mesajları).
+Bunlar dil paketiyle çevrilemez. Bu betik 20 modun kodundaki yaklaşık 220 metni Türkçeleştirir
+(Dungeons and Combat, Endless Biomes, Dragon Radar, Soulrend Core/Origins, Traveloptics ve diğerleri).
+
+**Bu betik mod jar dosyalarını değiştirir.** Her jar önce `.minecraft\jar-metin-yedek` klasörüne yedeklenir.
+Yalnızca bu depodaki mod sürümleriyle çalışır; farklı sürümde o metin atlanır. Bilgisayarınızda Java gerekir
+(Minecraft'ın kendi Java'sı otomatik bulunur). Oyunu kapatıp çalıştırın:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\jar_metin_yama.ps1
+```
+
+Geri almak için:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\jar_metin_yama.ps1 -GeriAl
+```
+
+Depoda yalnızca Türkçe metin ve İngilizce metnin kısa özeti (`patches\sinif.json`) bulunur; mod içeriği dağıtılmaz.
