@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## 1.6.0 - 2027-01-01
+- Yetenek Ağacı (O tuşu) Türkçeleştirildi: yetenek açıklamaları, başlıklar ve sınır etiketleri (Soulrend skilltree datapack'i, 514 dosya). Etiketler hem yeteneklerde hem ağaç sınır tanımlarında birlikte değiştirildi.
+
 ## 1.5.1 - 2027-01-01
 - Rebalance datapack'indeki 4 miniboss dosyasının (Honeyed Archer, Undead Knight, Fast Enderman, Withering Archer) adı da Türkçeleştirildi. Dosyalar yerinde yamalandığı için denge ayarları değişmez.
 
