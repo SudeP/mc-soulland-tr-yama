@@ -2,7 +2,7 @@
 
 ## 1.7.2 - 2027-01-02
 - jar_metin_yama: Dungeons and Combat için 549 eşya ipucu satırı daha (Lanetli Lamba vb. "Off-Hand Effect" metinleri).
-- tuslar: Traveler's Backpack envanter tuşu Soulweapons yeteneğiyle çakışmasın diye = tuşuna taşındı.
+- tuslar: Soulweapons özel yetenek tuşu, Traveler's Backpack envanter tuşuyla (I) çakışmasın diye Z tuşuna taşındı.
 
 ## 1.7.1 - 2027-01-02
 - Kaşifin Pusulası (Explorer's Compass) yapı listesi: 680 yapı, yapı grubu ve boyut adı Türkçeleştirildi (soulrend_structures dil dosyası). Adlar, yapı kimliklerinden kelime sözlüğüyle üretildi.
